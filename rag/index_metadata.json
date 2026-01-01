@@ -1,0 +1,122 @@
+[
+  {
+    "source_file": "sandstone.md",
+    "rock_type": "sandstone",
+    "section_title": "Introduction",
+    "chunk_text": "# Rock Type: Sandstone"
+  },
+  {
+    "source_file": "sandstone.md",
+    "rock_type": "sandstone",
+    "section_title": "General Properties",
+    "chunk_text": "- Porous sedimentary rock\n- Highly absorbent\n- Vulnerable to both acids and alkalis"
+  },
+  {
+    "source_file": "sandstone.md",
+    "rock_type": "sandstone",
+    "section_title": "Damage: Algae / Moss Growth",
+    "chunk_text": "**Cause:** Moisture, shade\n\n**Recommended Chemical:** Biocide / Hydrogen Peroxide  \n**Safe Concentration:** 2% – 4%  \n**Dosage Rule:** 4 ml per 100 cm²  \n**Application Time:** 10 minutes"
+  },
+  {
+    "source_file": "sandstone.md",
+    "rock_type": "sandstone",
+    "section_title": "Damage: Black Crust (Pollution)",
+    "chunk_text": "**Cause:** Urban pollution + moisture\n\n**Recommended Chemical:** Ammonium Carbonate Poultice  \n**Concentration:** Low-strength  \n**Procedure:** Controlled poultice application only"
+  },
+  {
+    "source_file": "sandstone.md",
+    "rock_type": "sandstone",
+    "section_title": "Damage: Salt Crystallization",
+    "chunk_text": "**Cause:** Rising damp\n\n**Recommended Treatment:** Repeated distilled water washes  \n**Rule:** No aggressive chemicals"
+  },
+  {
+    "source_file": "sandstone.md",
+    "rock_type": "sandstone",
+    "section_title": "Warnings",
+    "chunk_text": "- Avoid strong acids\n- Avoid pressure washing\n- Do not oversaturate"
+  },
+  {
+    "source_file": "sandstone.md",
+    "rock_type": "sandstone",
+    "section_title": "Safety Notes",
+    "chunk_text": "- Always test on small area\n- Allow stone to dry fully between treatments"
+  },
+  {
+    "source_file": "marble.md",
+    "rock_type": "marble",
+    "section_title": "Introduction",
+    "chunk_text": "# Rock Type: Marble"
+  },
+  {
+    "source_file": "marble.md",
+    "rock_type": "marble",
+    "section_title": "General Properties",
+    "chunk_text": "- Soft, calcareous stone\n- Highly sensitive to acids\n- Used in sculptures, temples, heritage sites"
+  },
+  {
+    "source_file": "marble.md",
+    "rock_type": "marble",
+    "section_title": "⚠️ STRICT WARNING",
+    "chunk_text": "**Acids must NEVER be used on marble.**  \nThis includes:\n- Hydrochloric acid\n- Acetic acid\n- Vinegar\n- Lemon-based cleaners"
+  },
+  {
+    "source_file": "marble.md",
+    "rock_type": "marble",
+    "section_title": "Damage: Surface Dirt / Organic Stains",
+    "chunk_text": "**Cause:** Pollution, handling, moisture\n\n**Recommended Chemical:** Hydrogen Peroxide  \n**Safe Concentration:** 1% – 3%  \n**Dosage Rule:** 3 ml per 100 cm²  \n**Application Time:** 5–10 minutes  \n\n**Procedure:**\n1. Dry clean surface\n2. Apply diluted hydrogen peroxide\n3. Gently wipe\n4. Rinse immediately"
+  },
+  {
+    "source_file": "marble.md",
+    "rock_type": "marble",
+    "section_title": "Damage: Yellowing / Aging",
+    "chunk_text": "**Cause:** Oxidation, age-related patina\n\n**Recommended Chemical:** Distilled Water + Neutral Soap  \n**Concentration:** Neutral (pH ~7)"
+  },
+  {
+    "source_file": "marble.md",
+    "rock_type": "marble",
+    "section_title": "Damage: Minor Oil Stains",
+    "chunk_text": "**Recommended Treatment:** Poultice (clay + distilled water)"
+  },
+  {
+    "source_file": "marble.md",
+    "rock_type": "marble",
+    "section_title": "Safety Notes",
+    "chunk_text": "- No acids under any circumstances\n- Use soft cloths only\n- Minimal moisture exposure"
+  },
+  {
+    "source_file": "granite.md",
+    "rock_type": "granite",
+    "section_title": "Introduction",
+    "chunk_text": "# Rock Type: Granite"
+  },
+  {
+    "source_file": "granite.md",
+    "rock_type": "granite",
+    "section_title": "General Properties",
+    "chunk_text": "- Hard, igneous stone\n- Acid-resistant but sensitive to prolonged chemical exposure\n- Common in monuments, flooring, heritage structures"
+  },
+  {
+    "source_file": "granite.md",
+    "rock_type": "granite",
+    "section_title": "Damage: Black Spots (Biological / Organic Stains)",
+    "chunk_text": "**Cause:** Algae, fungi, moisture retention\n\n**Recommended Chemical:** Hydrogen Peroxide  \n**Safe Concentration:** 3% – 6%  \n**Dosage Rule:** 5 ml per 100 cm²  \n**Application Time:** 10–15 minutes  \n\n**Procedure:**\n1. Clean surface with water\n2. Apply hydrogen peroxide evenly\n3. Allow reaction\n4. Scrub gently with soft brush\n5. Rinse thoroughly\n\n**Warnings:**\n- Do not mix with acids\n- Avoid metal brushes"
+  },
+  {
+    "source_file": "granite.md",
+    "rock_type": "granite",
+    "section_title": "Damage: Paint / Cement Residue",
+    "chunk_text": "**Cause:** Construction splashes\n\n**Recommended Chemical:** Mild Alkaline Cleaner (pH 8–9)  \n**Safe Concentration:** As per manufacturer  \n**Dosage Rule:** 10 ml per 100 cm²  \n\n**Warnings:**\n- Avoid strong acids\n- Test on small area first"
+  },
+  {
+    "source_file": "granite.md",
+    "rock_type": "granite",
+    "section_title": "Damage: Salt Efflorescence",
+    "chunk_text": "**Cause:** Water seepage and salt migration\n\n**Recommended Chemical:** Distilled Water / Weak Ammonium Solution  \n**Concentration:** <2%  \n**Procedure:** Multiple light washes preferred"
+  },
+  {
+    "source_file": "granite.md",
+    "rock_type": "granite",
+    "section_title": "Safety Notes",
+    "chunk_text": "- Always wear gloves\n- Rinse surface after treatment\n- Avoid repeated high-concentration exposure"
+  }
+]

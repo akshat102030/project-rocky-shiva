@@ -1,0 +1,23 @@
+# Core dependencies
+# Note: Python 3.9 or higher is required (not installed via pip)
+
+# Required dependencies for RAG and vector search
+sentence-transformers>=2.2.0  # For RAG embeddings
+faiss-cpu>=1.7.4  # For vector search (use faiss-gpu if you have CUDA)
+numpy>=1.24.0  # For numerical operations
+
+# Image processing
+pillow>=10.0.0  # For image processing and analysis
+
+# AI API support (optional - install if you want AI enhancement)
+openai>=1.0.0  # Required for Grok API (free) and OpenAI API
+# anthropic>=0.18.0  # For Anthropic Claude API (uncomment if using Anthropic)
+
+# PDF generation
+reportlab>=4.0.0  # For generating conservation plan PDFs
+
+# Optional: For future enhancements
+# opencv-python>=4.8.0  # For advanced image analysis
+# fastapi>=0.104.0  # For API endpoints
+# uvicorn>=0.24.0  # For API server
+
