@@ -42,11 +42,18 @@ image_conservation_plan.pdf
 *.pdf
 !data/knowledge/*.md
 
-# API Keys (never commit these!)
+# API Keys and Environment Files (never commit these!)
 .env
+.env.*
+*.env
 .env.local
+.env.production
+.env.development
 *.key
 *_api_key.txt
+*api_key*
+config.env
+secrets.env
 
 # Jupyter Notebook
 .ipynb_checkpoints
